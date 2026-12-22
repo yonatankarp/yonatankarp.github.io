@@ -39,7 +39,7 @@
     "mermaid": "12.4.1",
     "pdf-lib": "^1.17.1",
     "playwright": "^1.66.0",
-    "vite": "8.4.0"
+    "vite": "8.4.4"
   },
   "overrides": {
     "minimatch": "^11.0.4"

@@ -152,6 +152,6 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-    uses: yonatankarp/github-actions/.github/workflows/dependabot-auto-merge.yml@297410f4ae5973221b8ac10fff5e370d9c1212af # v2
+    uses: yonatankarp/github-actions/.github/workflows/dependabot-auto-merge.yml@ea6f58b99b90e4d3e0b45a0140893eed9b7c8d9a # v2
     secrets:
       GITHUB_PAT: ${{ secrets.REVIEWER_GITHUB_TOKEN }}
